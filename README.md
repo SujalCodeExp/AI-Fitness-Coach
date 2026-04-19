@@ -1,20 +1,40 @@
-<<<<<<< HEAD
-# React + Vite
+# 🏋️ AI Fitness Coach
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time AI-powered fitness coach that detects exercise form and posture using the device camera and provides instant voice feedback to improve performance and prevent injuries.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 🎥 Real-time posture detection using camera
+- 🧠 AI-based form correction
+- 🔊 Voice feedback for instant guidance
+- 📊 Rep counting and performance tracking
+- ⚡ Fast and responsive UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# AI-Fitness-Coach
->>>>>>> 3476146dd0b3887b19c6424b85cd120ce4e48e3c
+- Frontend: React + Vite
+- AI/Logic: (add what you used — e.g., MediaPipe / custom logic)
+- Styling: (Tailwind / CSS / etc.)
+
+---
+
+## 📸 How It Works
+
+1. User opens the app
+2. Camera starts detecting body posture
+3. AI analyzes movement in real-time
+4. Voice feedback corrects form
+5. Reps are counted automatically
+
+---
+
+## 🎯 Purpose
+
+This project is built to solve a real problem:
+Many fitness enthusiasts perform exercises with incorrect form, leading to injuries.
+
+This AI coach helps users train safely without needing a personal trainer.
