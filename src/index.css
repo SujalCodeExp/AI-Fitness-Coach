@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+:root {
+  --bg-dark: #0f1115;
+  --bg-panel: #1a1c23;
+  --text-main: #f5f6fa;
+  --text-muted: #8a8d9a;
+  
+  --primary-color: #3b82f6;
+  --accent-neon: #00ff88;
+  --error-red: #ff3366;
+  --warning-orange: #ffaa00;
+
+  --font-family: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Typography */
+h1 { font-size: 3rem; font-weight: 800; line-height: 1.2; text-transform: uppercase; letter-spacing: 1px; }
+h2 { font-size: 2rem; font-weight: 600; }
+h3 { font-size: 1.5rem; font-weight: 600; }
+p { font-size: 1rem; color: var(--text-muted); line-height: 1.6; }
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent-neon), #00cc6a);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 255, 136, 0.3);
+}
+
+.btn-secondary {
+  background: var(--bg-panel);
+  color: var(--text-main);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Utilities for Feedback */
+.status-good { color: var(--accent-neon); text-shadow: 0 0 10px rgba(0, 255, 136, 0.4); }
+.status-bad { color: var(--error-red); text-shadow: 0 0 10px rgba(255, 51, 102, 0.4); }
+
+.card {
+  background: var(--bg-panel);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Animations */
+@keyframes pulseGlow {
+  0% { box-shadow: 0 0 0 0 rgba(0, 255, 136, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(0, 255, 136, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 255, 136, 0); }
+}
+
+.micro-anim {
+  animation: pulseGlow 2s infinite;
+}
+
+/* Glassmorphism Panel */
+.glass-panel {
+  background: rgba(26, 28, 35, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+}
